@@ -121,20 +121,6 @@ import Iphone14_05 from "../assets/ProductImage/iphoneImg/iphone14/iphone14-05.j
 import Iphone14_06 from "../assets/ProductImage/iphoneImg/iphone14/iphone14-06.jpg";
 import Iphone14_07 from "../assets/ProductImage/iphoneImg/iphone14/iphone14-07.jpg";
 
-////////// Iphone - 14pro-Max
-import Iphone14pro_max from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max.jpg";
-import Iphone14pro_max_black from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-black.jpg";
-import Iphone14pro_max_gold from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-gold.jpg";
-import Iphone14pro_max_purple from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-purple.jpg";
-import Iphone14pro_max_white from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-white.jpg";
-
-import Iphone14pro_max_01 from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-01.jpg";
-import Iphone14pro_max_02 from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-02.jpg";
-import Iphone14pro_max_03 from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-03.jpg";
-import Iphone14pro_max_04 from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-04.jpg";
-import Iphone14pro_max_05 from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-05.jpg";
-import Iphone14pro_max_06 from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-06.jpg";
-import Iphone14pro_max_07 from "../assets/ProductImage/iphoneImg/iphone14pro-max/iphone14pro-max-07.jpg";
 
 ////////// Iphone - 15
 import Iphone15 from "../assets/ProductImage/iphoneImg/iphone15/iphone15.jpg";
@@ -854,83 +840,7 @@ export const ProductDetail = [
       "Face ID for secure authentication",
     ],
   },
-  {
-    id: 109,
-    name: "Apple iPhone 14 Pro Max",
-    store: 'Visit the Apple Store',
-    pagination: 'Sponsored Electronics › Wearable Technology › Apple Products',
-    rating: "637357",
-    review: "1000",
-    emi: "7197",
-    delivery: "Wednesday, Aug 18",
-    price: "129900",
-    status: "In stock",
-    soldby: "Darshita Electronics",
-    image: Iphone14pro_max,
-    smallImg: [
-      {
-        id: 1,
-        image: Iphone14pro_max_01,
-      },
-      {
-        id: 2,
-        image: Iphone14pro_max_02,
-      },
-      {
-        id: 3,
-        image: Iphone14pro_max_03,
-      },
-      {
-        id: 4,
-        image: Iphone14pro_max_04,
-      },
-      {
-        id: 5,
-        image: Iphone14pro_max_05,
-      },
-      {
-        id: 6,
-        image: Iphone14pro_max_06,
-      },
-      {
-        id: 7,
-        image: Iphone14pro_max_07,
-      },
-    ],
-    colors: [
-      {
-        id: 1,
-        price: '1,29,900.00',
-        image: Iphone14pro_max_black,
-        color: 'Black'
-      },
-      {
-        id: 2,
-        price: '1,29,900.00',
-        image: Iphone14pro_max_purple,
-        color: 'Purple'
-      },
-      {
-        id: 3,
-        price: '1,29,900.00',
-        image: Iphone14pro_max_gold,
-        color: 'Gold'
-      },
-      {
-        id: 4,
-        price: '1,29,900.00',
-        image: Iphone14pro_max_white,
-        color: 'White'
-      },
-    ],
-    about: [
-      "17.00 cm (6.7-inch) Super Retina XDR display featuring Always-On and ProMotion",
-      "Dynamic Island, a magical new way to interact with iPhone",
-      "48MP Main camera for up to 4x greater resolution",
-      "Cinematic mode now in 4K Dolby Vision up to 30 fps",
-      "Action mode for smooth, steady, handheld videos",
-    ],
-  },
+
   {
     id: 110,
     name: "Apple iPhone 14",
