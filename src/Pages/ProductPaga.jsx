@@ -259,19 +259,3 @@ export const SmallProduct = ({ smallImg = [], onImageClick }) => {
   );
 };
 
-
-
-// export const SmallProduct = ({ colors = [] }) => {
-//   // if (!colors.length) return null;
-
-//   return (
-//     <>
-//       {.map((item) => (
-//         <div className="small-product" key={item.id}>
-//           <img src={item.image} alt={item.color} />
-//         </div>
-//       ))}
-//     </>
-//   );
-// };
-
